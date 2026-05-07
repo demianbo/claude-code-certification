@@ -48,7 +48,7 @@ export async function POST(req: Request) {
       if (projectId) {
         try {
           // Check if user is authenticated
-          const session = await getSession();
+          // const session = await getSession();
           if (!session) {
             console.error("User not authenticated, cannot save project");
             return;
